@@ -1,0 +1,12 @@
+[
+  { "claim": "solo: the parent's last request carried 4,699 characters", "path": "solo.parent_last_request_chars", "equals": 4699 },
+  { "claim": "with two subagents: 793", "path": "subagents.parent_last_request_chars", "equals": 793 },
+  { "claim": "the parent sends two delegate calls", "path": "subagents.delegations", "equals": 2 },
+  { "claim": "the solo agent opened three files: invoice, tax module, tests", "path": "solo.parent_reads", "equals": ["invoice.py", "tax.py", "test_invoice.py"] },
+  { "claim": "solo took two requests", "path": "solo.requests", "equals": 2 },
+  { "claim": "with subagents, six", "path": "subagents.requests", "equals": 6 },
+  { "claim": "the whole harness is fifty-four lines", "path": "harness_py_lines", "equals": 54 },
+  { "claim": "eighty-three percent smaller (title: cut by 83%)", "path": "context_cut_pct", "equals": 83 },
+  { "claim": "twenty-five percent more characters went over the wire", "path": "total_chars_increase_pct", "equals": 25 },
+  { "claim": "same bug: total is 98.00, expected 108.00", "path": "bug", "equals": "test_total_with_discount: total is 98.00, expected 108.00" }
+]

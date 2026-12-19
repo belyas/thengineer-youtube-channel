@@ -1,0 +1,32 @@
+{
+  "model": "stub (scripted replies)",
+  "harness_py_lines": 54,
+  "bug": "test_total_with_discount: total is 98.00, expected 108.00",
+  "answer": "total subtracts the discount twice, but tax is already computed on the discounted amount. Use subtotal - discount + tax.",
+  "solo": {
+    "parent_reads": [
+      "invoice.py",
+      "tax.py",
+      "test_invoice.py"
+    ],
+    "delegations": 0,
+    "sub_reads": [],
+    "parent_last_request_chars": 4699,
+    "requests": 2,
+    "total_chars": 4771
+  },
+  "subagents": {
+    "parent_reads": [],
+    "delegations": 2,
+    "sub_reads": [
+      "invoice.py",
+      "tax.py",
+      "test_invoice.py"
+    ],
+    "parent_last_request_chars": 793,
+    "requests": 6,
+    "total_chars": 5971
+  },
+  "context_cut_pct": 83,
+  "total_chars_increase_pct": 25
+}

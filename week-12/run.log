@@ -1,0 +1,22 @@
+
+== solo ==
+parent -> read_file invoice.py
+parent -> read_file tax.py
+parent -> read_file test_invoice.py
+Answer: total subtracts the discount twice, but tax is already computed on the discounted amount. Use subtotal - discount + tax.
+parent's last request: 4,699 characters of history
+all requests: 2, 4,771 characters in total
+
+== subagents ==
+parent -> delegate Read invoice.py and tax.py. In two sentences, ex
+parent -> delegate Read test_invoice.py. List each test and what it
+  sub -> read_file invoice.py
+  sub -> read_file tax.py
+  sub -> read_file test_invoice.py
+Answer: total subtracts the discount twice, but tax is already computed on the discounted amount. Use subtotal - discount + tax.
+parent's last request: 793 characters of history
+all requests: 6, 5,971 characters in total
+
+PASS test_subtotal
+PASS test_tax_without_discount
+FAIL test_total_with_discount: total is 98.00, expected 108.00
