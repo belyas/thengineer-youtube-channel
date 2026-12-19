@@ -1,0 +1,57 @@
+{
+  "contains": {
+    "passed": 10,
+    "agrees_with_labels": 6,
+    "false_pass": 4,
+    "false_fail": 0,
+    "verdicts": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "exact": {
+    "passed": 3,
+    "agrees_with_labels": 7,
+    "false_pass": 0,
+    "false_fail": 3,
+    "verdicts": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false
+    ]
+  },
+  "final_line": {
+    "passed": 6,
+    "agrees_with_labels": 10,
+    "false_pass": 0,
+    "false_fail": 0,
+    "verdicts": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+    ]
+  },
+  "truly_correct": 6
+}

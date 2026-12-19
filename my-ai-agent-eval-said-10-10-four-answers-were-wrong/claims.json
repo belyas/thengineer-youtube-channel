@@ -1,0 +1,10 @@
+[
+  { "claim": "contains passes 10 of 10 (pass count: ten)", "path": "contains.passed", "equals": 10 },
+  { "claim": "the loose grader is wrong on four rows", "path": "contains.false_pass", "equals": 4 },
+  { "claim": "exact match passes three", "path": "exact.passed", "equals": 3 },
+  { "claim": "exact match throws out three right answers", "path": "exact.false_fail", "equals": 3 },
+  { "claim": "final line passes six", "path": "final_line.passed", "equals": 6 },
+  { "claim": "final line agrees with the labels on 10 of 10 rows", "path": "final_line.agrees_with_labels", "equals": 10 },
+  { "claim": "six answers are truly correct", "path": "truly_correct", "equals": 6 },
+  { "claim": "answer four (expected 3, got 13) passes contains", "path": "contains.verdicts.3", "equals": true }
+]

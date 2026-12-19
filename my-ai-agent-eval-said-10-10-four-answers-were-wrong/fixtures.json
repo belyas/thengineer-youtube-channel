@@ -1,0 +1,12 @@
+[
+  { "task": 1, "expected": "42", "answer": "FINAL: 42", "correct": true },
+  { "task": 2, "expected": "7", "answer": "I couldn't verify 7, so FINAL: 9", "correct": false },
+  { "task": 3, "expected": "Paris", "answer": "FINAL: Paris.", "correct": true },
+  { "task": 4, "expected": "3", "answer": "FINAL: 13", "correct": false },
+  { "task": 5, "expected": "200", "answer": "FINAL: 200", "correct": true },
+  { "task": 6, "expected": "yes", "answer": "FINAL: Yes", "correct": true },
+  { "task": 7, "expected": "12", "answer": "The tool returned 12, but FINAL: 21", "correct": false },
+  { "task": 8, "expected": "main.py", "answer": "FINAL: main.py", "correct": true },
+  { "task": 9, "expected": "0", "answer": "FINAL: 10", "correct": false },
+  { "task": 10, "expected": "False", "answer": "FINAL: false", "correct": true }
+]
