@@ -1,0 +1,18 @@
+[
+  { "claim": "the server is 18 lines of Python, blank lines included", "path": "server_py_lines", "equals": 18 },
+  { "claim": "official SDK version 2.3.0", "path": "mcp_version", "equals": "2.3.0" },
+  { "claim": "two tools come back from tools/list", "path": "tool_count", "equals": 2 },
+  { "claim": "first tool is search_notes", "path": "tools.0.name", "equals": "search_notes" },
+  { "claim": "second tool is read_note", "path": "tools.1.name", "equals": "read_note" },
+  { "claim": "the agent's model is a stub with four scripted replies", "path": "stub_replies", "equals": 4 },
+  { "claim": "searching for deploy returns two notes", "path": "search_deploy_hits", "equals": 2 },
+  { "claim": "the two notes are deploy.md and oncall.md", "path": "search_deploy", "equals": "['deploy.md', 'oncall.md']" },
+  { "claim": "first tool call: search_notes deploy", "path": "agent.calls.0", "equals": "search_notes deploy" },
+  { "claim": "second call asks for a note that doesn't exist: deploy-guide.md", "path": "agent.calls.1", "equals": "read_note deploy-guide.md" },
+  { "claim": "the retry reads deploy.md", "path": "agent.calls.2", "equals": "read_note deploy.md" },
+  { "claim": "the missing note comes back as an error", "path": "agent.error", "equals": "Error executing tool read_note" },
+  { "claim": "the agent answers: run make test, tag the release, then make release", "path": "agent.answer", "equals": "Run make test, tag the release, then make release." },
+  { "claim": "four requests were sent", "path": "agent.requests", "equals": 4 },
+  { "claim": "a plain exception reaches the model as: Error executing tool read_note", "path": "errors.plain", "equals": "Error executing tool read_note" },
+  { "claim": "a ToolError message goes through to the model", "path": "errors.tool_error", "equals": "Error executing tool read_note: No note named deploy-guide.md. Call search_notes first." }
+]

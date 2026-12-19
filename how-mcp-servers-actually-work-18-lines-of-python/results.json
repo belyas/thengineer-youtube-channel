@@ -1,0 +1,33 @@
+{
+  "model": "stub (4 scripted replies)",
+  "stub_replies": 4,
+  "mcp_version": "2.3.0",
+  "server_py_lines": 18,
+  "tool_count": 2,
+  "tools": [
+    {
+      "name": "search_notes",
+      "description": "Find notes whose text contains the query."
+    },
+    {
+      "name": "read_note",
+      "description": "Return the full text of one note."
+    }
+  ],
+  "search_deploy": "['deploy.md', 'oncall.md']",
+  "search_deploy_hits": 2,
+  "agent": {
+    "calls": [
+      "search_notes deploy",
+      "read_note deploy-guide.md",
+      "read_note deploy.md"
+    ],
+    "error": "Error executing tool read_note",
+    "answer": "Run make test, tag the release, then make release.",
+    "requests": 4
+  },
+  "errors": {
+    "plain": "Error executing tool read_note",
+    "tool_error": "Error executing tool read_note: No note named deploy-guide.md. Call search_notes first."
+  }
+}

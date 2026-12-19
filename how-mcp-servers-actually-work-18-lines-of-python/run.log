@@ -1,0 +1,21 @@
+--- list_tools.py
+search_notes: Find notes whose text contains the query.
+  required=['query'] properties={'query': 'string'}
+read_note: Return the full text of one note.
+  required=['name'] properties={'name': 'string'}
+search_notes deploy -> ['oncall.md', 'deploy.md']
+
+--- agent.py
+-> search_notes deploy
+   oncall.md | deploy.md
+-> read_note deploy-guide.md
+   is_error: Error executing tool read_note
+-> read_note deploy.md
+   # Deploy | 1. Run the tests: make test | 2. Tag the release:
+Answer: Run make test, tag the release, then make release.
+requests sent: 4
+tools the model saw: ['search_notes', 'read_note']
+
+--- errors.py
+server.py: is_error=True -> Error executing tool read_note
+server_fixed.py: is_error=True -> Error executing tool read_note: No note named deploy-guide.md. Call search_notes first.
