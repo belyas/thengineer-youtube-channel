@@ -20,5 +20,3 @@ not tokens. With a real model, the requests, the files it reads and the sizes wi
 To run against the real API instead of the stub: in demo.py, replace the client line with
 `anthropic.Anthropic()` (reads ANTHROPIC_API_KEY) and set ANTHROPIC_MODEL; demo.py's per-mode
 comparison relies on the stub, so with a real model just call `harness.agent(client, task)`.
-
-Sources and assumptions behind every number: ../sources-and-takes.md
