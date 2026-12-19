@@ -1,7 +1,7 @@
 """Runs the subagent demo and writes results.json (every number the video shows comes from here).
 Model = stub.py (scripted replies); the harness, subagent loops, thread pool and file reads are real.
 Sizes are characters of JSON history (len(json.dumps(messages))), not tokens.
-Run from the project root: .venv/bin/python src/videos/week-12/code/run.py"""
+Run from this folder: pip install -r requirements.txt && python3 run.py"""
 import json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 out = subprocess.run([sys.executable, "demo.py"], cwd=HERE, capture_output=True, text=True, check=True).stdout

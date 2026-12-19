@@ -1,4 +1,4 @@
-"""Week 08's 40-line harness, plus subagents: a delegate tool that runs a
+"""A small agent harness (40 lines in its plain form), plus subagents: a delegate tool that runs a
 fresh, read-only agent loop and returns only its final answer."""
 import os, pathlib, subprocess
 from concurrent.futures import ThreadPoolExecutor
