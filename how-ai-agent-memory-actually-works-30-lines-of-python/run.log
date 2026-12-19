@@ -1,0 +1,24 @@
+memory index: (empty)
+-> run python test_shop.py
+run `python test_shop.py`? [y/N]    KeyError: 'APP_ENV'
+-> read_file config.py
+-> run APP_ENV=test python test_shop.py
+run `APP_ENV=test python test_shop.py`? [y/N]    2 tests passed
+-> save_memory tests.md
+Answer: Tests pass. They need APP_ENV=test.
+requests sent: 5
+
+memory index: - tests.md: how to run the tests (they need APP_ENV)
+-> read_memory tests.md
+-> run APP_ENV=test python test_shop.py
+run `APP_ENV=test python test_shop.py`? [y/N]    2 tests passed
+Answer: Tests pass.
+requests sent: 3
+
+refused: ../config.py isn't a valid note name
+refused: ../../secrets.md isn't a valid note name
+refused: MEMORY.md isn't a valid note name
+saved tests.md twice, index lines: 1
+note now says: new command
+notes saved: 250, loaded: 200
+tests.md still in the loaded index: False

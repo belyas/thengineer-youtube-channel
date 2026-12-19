@@ -1,0 +1,1 @@
+- tests.md: how to run the tests (they need APP_ENV)

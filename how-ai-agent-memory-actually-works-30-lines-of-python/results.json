@@ -1,0 +1,39 @@
+{
+  "model": "stub (scripted replies)",
+  "memory_py_lines": 30,
+  "session1": {
+    "index": "(empty)",
+    "crashed": true,
+    "saved_note": true,
+    "requests": 5,
+    "tools": [
+      "run python test_shop.py",
+      "read_file config.py",
+      "run APP_ENV=test python test_shop.py",
+      "save_memory tests.md"
+    ]
+  },
+  "session2": {
+    "read_note": true,
+    "crashed": false,
+    "requests": 3,
+    "tools": [
+      "read_memory tests.md",
+      "run APP_ENV=test python test_shop.py"
+    ]
+  },
+  "limits": {
+    "refused": [
+      "../config.py",
+      "../../secrets.md",
+      "MEMORY.md"
+    ],
+    "index_lines_after_two_saves": 1,
+    "saved": 250,
+    "loaded": 200,
+    "tests_md_still_loaded": false,
+    "forgotten": 50
+  },
+  "saved_index": "- tests.md: how to run the tests (they need APP_ENV)",
+  "saved_note": "Run: APP_ENV=test python test_shop.py\nWhy: config.py reads APP_ENV at import and has no default."
+}
